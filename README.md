@@ -1,47 +1,26 @@
 # Microsoft SharePoint Framework Training Module - Getting Started with the SharePoint Framework
 
+> [!IMPORTANT]
+> This repository is archived and no longer maintained.
+> Find the module's resources here instead:
+>
+> - **Code samples:** [mslearn-module-get-started](https://github.com/pnp/sp-dev-fx-webparts/tree/main/tutorials/mslearn-module-get-started) in the PnP [sp-dev-fx-webparts](https://github.com/pnp/sp-dev-fx-webparts) repository
+> - **Hands-on exercises:** [Microsoft Learn module](https://learn.microsoft.com/training/modules/sharepoint-spfx-get-started)
+> - **Slides:** the slide decks remain in this repository
+>
+> See the [version history](#version-history) for details.
+
 This module will introduce you to the SharePoint Framework as well as walk you through getting your local & online environment configured for developing with the SharePoint Framework.
-
-> This module is also published as a Microsoft Learn module: [Getting Started with the SharePoint Framework](https://learn.microsoft.com/training/modules/sharepoint-spfx-get-started)
-
-## Lab - Getting Started with the SharePoint Framework
-
-The lab for this module is available in multiple units within the associated Microsoft Learn module. Use the following links to jump to the specific unit. Each Microsoft Learn unit represents a different lab exercise & demo in the presentation.
-
-1. [Exercise - Create and configure your SharePoint Online developer tenant](https://learn.microsoft.com/training/modules/sharepoint-spfx-get-started/3-exercise-configure-tenant)
-
-   In this exercise, you'll configure your SharePoint environment to be ready for SharePoint Framework development.
-
-1. [Exercise - Configure your SharePoint Framework development environment](https://learn.microsoft.com/training/modules/sharepoint-spfx-get-started/5-exercise-setup-development-environment)
-
-   In this exercise, you set up your local developer environment with everything you need to start creating SharePoint Framework components.
-
-1. [Exercise - Interact with SPFx client-side web parts in modern sites](https://learn.microsoft.com/training/modules/sharepoint-spfx-get-started/7-exercise-client-side-web-parts)
-
-   In this exercise, you'll add and interact with Framework-based client-side web parts in a SharePoint Online modern site collection.
-
-## Demos
-
-- [Create and configure your SharePoint Online developer tenant](./Demos/01-appcatalog)
-- [Configure your SharePoint Framework development environment](./Demos/02-setup-env)
-- [Interact with SPFx client-side web parts in modern sites](./Demos/03-webpart)
 
 ## Watch the Module - Video
 
 This module has been recorded and is available in the SharePoint Development YouTube channel: [SharePoint Framework Training - Getting Started with the SharePoint Framework](https://www.youtube.com/watch?v=_Pt5cnU4MpU&list=PLR9nK3mnD-OV-RPXQ3Lco845qoEy7VJoc)
 
-## Contributors
-
-| Roles                | Author(s)                                                                                                      |
-| -------------------- | -------------------------------------------------------------------------------------------------------------- |
-| Lab Manuals / Slides | Andrew Connell (Microsoft MVP, [Voitanos](//github.com/voitanos)) [@andrewconnell](//github.com/andrewconnell) |
-| QA                   | Rob Windsor (Microsoft MVP) [@rob-windsor](//github.com/rob-windsor)                               |
-| Sponsor / Support    | Vesa Juvonen (Microsoft) [@VesaJuvonen](//github.com/VesaJuvonen)                                              |
-
 ## Version history
 
 | Version |        Date        |                      Comments                      |
 | ------- | ------------------ | -------------------------------------------------- |
+| 1.23    | December 9, 2026   | Archived; code samples moved to PnP sp-dev-fx-webparts |
 | 1.22    | May 24, 2026       | FY2026Q4 content refresh; update to SPFx v1.23.0   |
 | 1.21    | December 13, 2024  | FY2025Q2 content refresh                           |
 | 1.20    | June 12, 2024      | FY2024Q4 content refresh; update to SPFx v1.19.0   |
